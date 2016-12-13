@@ -1,0 +1,1 @@
+OK, this command by far took the most work. You CD to the AQUACONSOLE Installation Directory, type `update 1.0.5` and AquaConsole will add version 1.0.5 to a new folder and copy over all plugins.
